@@ -28,3 +28,5 @@ To navigate in the command line, type the command "cd" (change directory) and th
 This navigates to the parent folder pythonMods, then down to the specific package folder, executes the installation, and then navigates to the parent folder (".." in the command line refers to the parent folder of wherever you currently are).
 Repeat this process for each of the packages that downloaded in a .zip file. Notice that lxml will have an installer package and can be installed like "VCForPython27". Also, the order of the packages is important, as some of them require others in order to work. Follow the order I've listed them in and you should be fine.
 
+When you've finished adding all of the packages, test the upload scripts. I've included a sample xls file for manual upload, so this command should allow you to perform a test:
+    python data_transfer.py -xls 5G0E3559-sample.xls -nu -v
