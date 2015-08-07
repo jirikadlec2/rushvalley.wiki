@@ -4,4 +4,6 @@ This wiki is currently only targeted toward the Python directory of the reposito
 
 The purpose of this wiki is to help a user with or without programming experience to manage the data. See also the readme file in the python directory, which gives more specific information on data upload.
 
+See the pages list for titles that may help with specific questions.
+
 
