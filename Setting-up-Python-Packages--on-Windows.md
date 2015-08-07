@@ -12,6 +12,7 @@ Download these packages and put them in a folder of your choosing (I made a new 
 * [requests](https://github.com/kennethreitz/requests/archive/master.zip)
 * [dateutil](https://github.com/dateutil/dateutil/archive/master.zip)
 * [bitstring](https://pypi.python.org/packages/source/b/bitstring/bitstring-3.1.3.zip)
+* [suds](https://github.com/unomena/suds/archive/master.zip)
 
 First navigate to the folder with these packages and double click the package "VCForPython27.msi". This will start the Windows installer for the C++ compiler used by some of the packages. The installation process should be straightforward.
 
