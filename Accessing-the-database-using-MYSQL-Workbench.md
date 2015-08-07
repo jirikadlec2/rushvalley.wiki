@@ -2,7 +2,7 @@ Installation of MySQL Workbench should be relatively straightforward. To downloa
 
 For more detailed Workbench installation instructions, go to the [installation](http://dev.mysql.com/doc/workbench/en/wb-installing.html) page on the website and select the options for your platform.
 
-Once Workbench is installed, start it and select the button to create new connection (The plus sign next to the MySQL Connections text on the opening view of the application). A pop-up should then allow you to enter information to open a new connection. The connection name is up to you (I use WWO for Worldwater).
+Once Workbench is installed, start it and select the button to create new connection (The plus sign next to the MySQL Connections text on the opening view of the application). A pop-up should then allow you to enter information to open a new connection. The connection name is up to you (I use "WWO" for Worldwater).
 * Hostname: worldwater.byu.edu
 * Port: 3306
 * Username: WWO_Admin
