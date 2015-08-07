@@ -7,13 +7,12 @@ Once the installation process is finished, go to the Start menu, right click "Co
 Download these packages and put them in a folder of your choosing (I made a new folder, "C:\pythonMods"):
 * [C++ Compiler](http://www.microsoft.com/en-us/download/confirmation.aspx?id=44266)
 * [cython](https://github.com/cython/cython/archive/master.zip)
-* [libxml2](https://pypi.python.org/packages/2.7/l/lxml/lxml-3.4.4.win32-py2.7.exe#md5=f69924a6a43d992bf91daf8b0cb25db2)
-* [lxml](https://github.com/lxml/lxml/archive/master.zip)
+* [lxml](https://pypi.python.org/packages/2.7/l/lxml/lxml-3.4.4.win32-py2.7.exe#md5=f69924a6a43d992bf91daf8b0cb25db2)
 * [xlrd](https://github.com/python-excel/xlrd/archive/master.zip)
 * [requests](https://github.com/kennethreitz/requests/archive/master.zip)
-* [lxml](https://github.com/lxml/lxml/archive/master.zip)
+* [dateutil](https://github.com/dateutil/dateutil/archive/master.zip)
 
-First navigate to the folder with these packages and double click the package VCForPython27.msi. This will start the Windows installer for the C++ compiler used by some of the packages. The installation process should be straightforward.
+First navigate to the folder with these packages and double click the package "VCForPython27.msi". This will start the Windows installer for the C++ compiler used by some of the packages. The installation process should be straightforward.
 
 Navigate back to the folder with the downloaded packages and unzip each of the .zip folders (right click, select "Extract Here" for each). Then go to the Start menu and type "cmd" into the search box. Click on the "cmd.exe" result of the search to open a command line.
 
@@ -25,6 +24,5 @@ To navigate in the command line, type the command "cd" (change directory) and th
     cd ..
 
 This navigates to the parent folder pythonMods, then down to the specific package folder, executes the installation, and then navigates to the parent folder (".." in the command line refers to the parent folder of wherever you currently are).
-Repeat this process for 
-
+Repeat this process for each of the packages that downloaded in a .zip file. Notice that lxml will have an installer package and can be installed like "VCForPython27". Also, the order of the packages is important, as some of them require others in order to work. Follow the order I've listed them in and you should be fine.
 
