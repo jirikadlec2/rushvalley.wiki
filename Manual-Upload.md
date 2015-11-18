@@ -1,5 +1,5 @@
 ##Manual Upload Instructions###
-These instructions assume that you will either ssh into the worldwater server and use the code that resides there, or that you will have the knowledge required to install the necessary python modules. 
+These instructions assume that you will either ssh into the worldwater server and use the code that resides there, or that you will have the knowledge required to install the necessary [python modules](https://github.com/jirikadlec2/rushvalley/wiki/Required-Python-Packages). 
 
 ###File Format
 To run manually, data\_transfer.py must be executed with the -xls option and a file in .xls format. 5G0E3559-sample.xls is a sample xls file to show correct formatting.
