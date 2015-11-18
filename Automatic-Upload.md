@@ -1,4 +1,5 @@
 #Automatic Data Upload
+These instructions assume that you will ssh into the worldwater server and use the code that resides there, or that you will have the knowledge required to install the necessary [python modules](https://github.com/jirikadlec2/rushvalley/wiki/Required-Python-Packages). 
 
 The scripts that handle automatic upload are the same ones used for manual upload, with a different set of options chosen. They are hosted on worldwater.byu.edu, the server that also hosts the databases, and run with a crontab command every Monday morning at 1AM.
 
